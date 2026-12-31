@@ -1,13 +1,14 @@
 document.addEventListener("DOMContentLoaded", function(event) {
     var greetings = [
-        {greeting: "¡Hola!", language: "spanish"},
-        {greeting: "Hello!", language: "english"},
-        {greeting: "你好！", language: "chinese"},
-        {greeting: "こんにちは！", language: "japones"},
-        {greeting: "Bonjour!", language: "french"},
-        {greeting: "Ciao!", language: "italian"},
-        {greeting: "Olá!", language: "portuguese"},
-        {greeting: "안녕하세요!", language: "koreano"}
+        {greeting: "Hola, extraño", language: "spanish"},
+        {greeting: "Hello, stranger", language: "english"},
+        {greeting: "你好，陌生人", language: "chinese"},
+        {greeting: "こんにちは、見知らぬ人", language: "japones"},
+        {greeting: "Bonjour, inconnu", language: "french"},
+        {greeting: "Salve, sconosciuto", language: "italian"},
+        {greeting: "Olá, desconhecido", language: "portuguese"},
+        {greeting: "안녕하세요, 낯선 분", language: "koreano"},
+        {greeting: "مرحباً أيها الغريب", language: "arabic"}
     ];
 
     var id = 0;
@@ -20,7 +21,7 @@ document.addEventListener("DOMContentLoaded", function(event) {
         setTimeout(function() {
             greetingElement.style.opacity = 0;
             id = (id + 1) % greetings.length;
-            setTimeout(showGreetings, 1000);
+            setTimeout(showGreetings, 700);
         }, interval);
     }
 

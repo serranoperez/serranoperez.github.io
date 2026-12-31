@@ -1,32 +1,40 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Juan Pablo Serrano</title>
+    <title>Conway's Game of Life | Juan Pablo Serrano Pérez</title>
+    <meta name="description" content="Draw your own patterns and run Conway's Game of Life in the browser.">
+    <meta property="og:title" content="Conway's Game of Life | Juan Pablo Serrano Pérez">
+    <meta property="og:description" content="Draw your own patterns and run Conway's Game of Life in the browser.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://serranoperez.github.io/pages/conway.html">
+    <meta property="og:image" content="https://serranoperez.github.io/imgs/JP.jpeg">
+    <link rel="canonical" href="https://serranoperez.github.io/pages/conway.html">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-    <nav class="top">
+    <nav class="top" aria-label="Main">
         <ul>
             <li><a href="../index.html">Home</a></li>
-            <li><a href="../pages/about.html">About</a></li>
-            <li><a href="../pages/coding.html">Coding</a></li>
-            <li><a href="../pages/gallery.html">Gallery</a></li>
-            <li><a href="../pages/research.html">Researh</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="coding.html">Coding</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
         </ul>
     </nav>
-    <div id="info-text">
-    <h1 style="text-align: center; color: #cc00bb;">Conway's game of life</h1>
-    <p style="text-align: center;">Conway's game of life is a <span style = "font-family:courier,arial,helvética;">zero-player game</span> devised by the mathematician 
-        <a href="https://es.wikipedia.org/wiki/John_Horton_Conway" target="_blank" style="color: #cc00bb; text-decoration: none;"> John Conway</a>. It is a Turing complete cellular automaton.</p> 
-    <p style="text-align: center;"><a href="https://en.wikipedia.org/wiki/Conway's_Game_of_Life#Rules" target="_blank" style="color: #cc00bb; text-decoration: none;"> In this page</a>, 
-        you can find out how Conway's game of life is played</p>
-    <p style="text-align: center;">To start playing, click the screen below to turn on a cell alive. Press ENTER to start the game and to finish it.</p>
-    </div>
-    <div style="display: flex; justify-content: center; margin-top: 30px;">
-        <canvas id="gameCanvas" width="1500" height="400" style="border: 2px solid black;"></canvas>
-        <script src="../codes/conway.js"></script>
-    </div>
+    <main class="wide">
+        <h1>Conway's Game of Life</h1>
+        <p>A zero-player game devised by the mathematician <a href="https://en.wikipedia.org/wiki/John_Horton_Conway">John Conway</a>. It is a Turing complete cellular automaton. You can read <a href="https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life#Rules">the rules here</a>.</p>
+        <p>Click or drag on the board to turn cells on and off, then press Start (or Enter).</p>
+        <div class="controls">
+            <button type="button" id="toggle">Start</button>
+            <button type="button" id="random">Random</button>
+            <button type="button" id="clear">Clear</button>
+        </div>
+        <div><canvas id="gameCanvas">Your browser does not support canvas.</canvas></div>
+    </main>
+    <script src="../codes/conway.js"></script>
 </body>
 </html>

@@ -3,88 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Juan Pablo Serrano</title>
+    <title>Research | Juan Pablo Serrano Pérez</title>
+    <meta name="description" content="Publications, talks and teaching of Juan Pablo Serrano Pérez: distance ideals of graphs, evolutive sandpiles and combinatorics.">
+    <meta property="og:title" content="Research | Juan Pablo Serrano Pérez">
+    <meta property="og:description" content="Publications, talks and teaching of Juan Pablo Serrano Pérez: distance ideals of graphs, evolutive sandpiles and combinatorics.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://serranoperez.github.io/pages/research.html">
+    <meta property="og:image" content="https://serranoperez.github.io/imgs/JP.jpeg">
+    <link rel="canonical" href="https://serranoperez.github.io/pages/research.html">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../style.css">
 </head>
-<body>  
-    <nav class="top">
+<body>
+    <nav class="top" aria-label="Main">
         <ul>
             <li><a href="../index.html">Home</a></li>
-            <li><a href="../pages/about.html">About</a></li>
-            <li><a href="../pages/coding.html">Coding</a></li>
-            <li><a href="../pages/gallery.html">Gallery</a></li>
-            <!--<li><a href="../pages/conway.html">Conway's Game of Life</a></li>-->
+            <li><a href="about.html">About</a></li>
+            <li><a href="research.html" aria-current="page">Research</a></li>
+            <li><a href="coding.html">Coding</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
         </ul>
     </nav>
-    <div style="display: flex; justify-content: center; margin-top: 30px;">
-        <canvas id="canvas-feigenbaum" style="background-color: #000; color: #eee" width="800" height="400"></canvas>
-        <script src="../codes/feigenbaum.js"></script>
+    <div class="figure">
+        <canvas id="canvas-feigenbaum" width="800" height="400" role="img" aria-label="Animated bifurcation diagram of the logistic map"></canvas>
     </div>
-    <div id="info-text">
-    <h1 style="margin: 20px 80px; color: #ff8c00;">Research</h1>
-    <h2 style="margin: 20px 120px; color: #97068f;">Articles</h2>
-        <ol>
-            <li style="margin: 20px 120px;">
-                <p style="font-family:courier,arial,helvética;">
-                <a href="https://doi.org/10.1145/3747199.3747577" target="_blank" style="color: #319a00; text-decoration: none;">
-                <b>Graphs with two trivial distance ideals over the ring of polynomials with integer coefficients</b></a>, Carlos A. Alfaro, Teresa I. Hoekstra-Mendoza, Juan Pablo Serrano, Ralihe R. Villagrán, (2025)
+    <main>
+        <h1>Research</h1>
+        <p>I work on algebraic and structural graph theory: distance ideals of graphs and digraphs, forbidden induced subgraphs, and the dynamics of sandpiles on graphs.</p>
+
+        <h2>Articles</h2>
+        <ul class="entries">
+            <li>
+                <a class="title" href="https://doi.org/10.1145/3747199.3747577">Graphs with two trivial distance ideals over the ring of polynomials with integer coefficients</a>
+                <span class="meta">Carlos A. Alfaro, Teresa I. Hoekstra-Mendoza, Juan Pablo Serrano, Ralihe R. Villagrán</span>
+                <span class="meta">ISSAC 2025</span>
             </li>
-            <li style="margin: 20px 120px;">
-                <p style="font-family:courier,arial,helvética;">
-                <a href="https://doi.org/10.1016/j.amc.2025.129430" target="_blank" style="color: #319a00; text-decoration: none;">
-                <b>Distance ideals of digraphs</b></a>, Carlos A. Alfaro, Teresa I. Hoekstra-Mendoza, Juan Pablo Serrano, Ralihe R. Villagrán, (2025)
-                </p>
+            <li>
+                <a class="title" href="https://doi.org/10.1016/j.amc.2025.129430">Distance ideals of digraphs</a>
+                <span class="meta">Carlos A. Alfaro, Teresa I. Hoekstra-Mendoza, Juan Pablo Serrano, Ralihe R. Villagrán</span>
+                <span class="meta">Applied Mathematics and Computation, 2025. <a href="https://arxiv.org/abs/2408.02848">arXiv:2408.02848</a></span>
             </li>
-            <li style="margin: 20px 120px;">
-                <p style="font-family:courier,arial,helvética;">
-                <a href="https://doi.org/10.1016/j.physa.2024.130248" target="_blank" style="color: #319a00; text-decoration: none;">
-                <b>Evolutive sanpdiles</b></a>, Carlos A. Alfaro, Juan Pablo Serrano, Ralihe R. Villagrán, (2024)
-                </p>
-            </li>
-        </ol>
-    <h1 style="margin: 20px 80px; color: #ff8c00;">Books</h1>
-        <ol>
-            <li style="margin: 20px 120px;">
-                <p style="font-family:courier,arial,helvética;">
-                <a href="https://doi.org/10.1007/978-3-030-93954-0_75-1" target="_blank" style="color: #319a00; text-decoration: none;">
-                <b>Determinantal Ideals of Graphs</b></a>, Carlos A. Alfaro, Juan Pablo Serrano, Ralihe R. Villagrán, (2025)
-                </p>
-            </li>
-        </ol>
-    <h1 style="margin: 20px 80px; color: #ff8c00;">Talks</h1>
-        <ul>
-            <li style="margin: 20px 80px"><p style = "font-family:courier,arial,helvética;">
-                    <b><a href="../files/bucaramanga.pdf" target="_blank" style="color: #cc00bb; text-decoration: none;">Online talk for the Algebraic Curves and Coding Theory Course, Santander University</a></b>
-            </li>
-            <li style="margin: 20px 80px"><p style = "font-family:courier,arial,helvética;">
-                    <b><a href="../files/issac.pdf" target="_blank" style="color: #cc00bb; text-decoration: none;">50th International Symposium on Symbolic and Algebraic Computation (ISSAC), 2025</a></b>
-            </li>
-            <li style="margin: 20px 80px"><p style = "font-family:courier,arial,helvética;">
-                <b><a href="../files/VN2025.pdf" target="_blank" style="color: #cc00bb; text-decoration: none;">Coloquio Victor Neumann 2025</a></b>
-            </li>
-            <li style="margin: 20px 80px"><p style = "font-family:courier,arial,helvética;">
-                <b><a href="../files/tallerTopologia2025.pdf" target="_blank" style="color: #cc00bb; text-decoration: none;">Taller Mexicano de Topología 2025</a></b>
+            <li>
+                <a class="title" href="https://doi.org/10.1016/j.physa.2024.130248">Evolutive sandpiles</a>
+                <span class="meta">Carlos A. Alfaro, Juan Pablo Serrano, Ralihe R. Villagrán</span>
+                <span class="meta">Physica A: Statistical Mechanics and its Applications, 2024. <a href="https://arxiv.org/abs/2404.13137">arXiv:2404.13137</a></span>
             </li>
         </ul>
-    <h1 style="margin: 20px 80px; color: #ff8c00;">Teaching</h1>
-        <ul>
-        <li style="margin: 20px 80px"><p style = "font-family:courier,arial,helvética;">
-            <b><a href="../files/constancia-seminario.pdf" target="_blank" style="color: #cc00bb; text-decoration: none;">Cinvestav, Graduate Measure Theory Lectures</a></b>
-        </li>.
-        <li style="margin: 20px 80px"><p style = "font-family:courier,arial,helvética;">
-            <b><a href="../files/constancia_curso_propedeutico.pdf" target="_blank" style="color: #cc00bb; text-decoration: none;">Cinvestav, Graduate Preparatory Abstract Algebra Course</a></b>
-        </li>
+
+        <h2>Preprints</h2>
+        <ul class="entries">
+            <li>
+                <a class="title" href="https://arxiv.org/abs/2504.11706">The characterization of graphs with two trivial distance ideals</a>
+                <span class="meta">Carlos A. Alfaro, Teresa I. Hoekstra-Mendoza, Juan Pablo Serrano, Ralihe R. Villagrán</span>
+                <span class="meta">arXiv:2504.11706, 2025</span>
+            </li>
         </ul>
-    <h1 style="margin: 20px 80px; color: #ff8c00;">Academic work</h1>
-        <ul>
-        <li style="margin: 20px 80px"><p style = "font-family:courier,arial,helvética;"><a href="../files/msc thesis.pdf" target="_blank" style="color: #cc00bb; text-decoration: none;">
-            <b>M.Sc. - Thesis</b>, Clusters in Optimal Rectilinear Drawings of the Complete Graph: Insights into Potential Recursive Patterns</a>
-        </li>
+
+        <h2>Book chapters</h2>
+        <ul class="entries">
+            <li>
+                <a class="title" href="https://doi.org/10.1007/978-3-030-93954-0_75-1">Determinantal Ideals of Graphs</a>
+                <span class="meta">Carlos A. Alfaro, Juan Pablo Serrano, Ralihe R. Villagrán</span>
+                <span class="meta">Springer, 2025</span>
+            </li>
         </ul>
-    </div>
+
+        <h2>Talks</h2>
+        <ul class="entries">
+            <li>
+                <a class="title" href="../files/bucaramanga.pdf">The characterization of graphs with at most two trivial distance ideals</a>
+                <span class="meta">Algebraic Curves and Coding Theory course, Universidad Industrial de Santander, Colombia (online), May 2026. Certificate, PDF</span>
+            </li>
+            <li>
+                <a class="title" href="../files/issac.pdf">International Symposium on Symbolic and Algebraic Computation (ISSAC)</a>
+                <span class="meta">July 2025. Certificate, PDF</span>
+            </li>
+            <li>
+                <a class="title" href="../files/tallerTopologia2025.pdf">Evolutive sandpiles</a>
+                <span class="meta">Taller Mexicano de Topología, UNAM, Mexico City, June 2025. Certificate, PDF</span>
+            </li>
+            <li>
+                <a class="title" href="../files/VN2025.pdf">Evolutive sandpiles</a>
+                <span class="meta">Coloquio Víctor Neumann-Lara, April 2025. Slides, PDF</span>
+            </li>
+        </ul>
+
+        <h2>Teaching</h2>
+        <ul class="entries">
+            <li>
+                <a class="title" href="../files/constancia-seminario.pdf">Graduate Measure Theory Lectures</a>
+                <span class="meta">Cinvestav, January to June 2025. Certificate, PDF</span>
+            </li>
+            <li>
+                <a class="title" href="../files/constancia_curso_propedeutico.pdf">Graduate Preparatory Abstract Algebra Course</a>
+                <span class="meta">Cinvestav, June to July 2023. Certificate, PDF</span>
+            </li>
+        </ul>
+
+        <h2>Theses</h2>
+        <ul class="entries">
+            <li>
+                <a class="title" href="../files/msc%20thesis.pdf">Clusters in Optimal Rectilinear Drawings of the Complete Graph: Insights into Potential Recursive Patterns</a>
+                <span class="meta">MSc thesis, Cinvestav, 2024. PDF</span>
+            </li>
+        </ul>
+    </main>
+    <script src="../codes/feigenbaum.js"></script>
 </body>
 </html>
-
-
-
-

@@ -1,144 +1,112 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Juan Pablo Serrano</title>
+    <title>Gallery | Juan Pablo Serrano Pérez</title>
+    <meta name="description" content="Photos from conferences, talks and life.">
+    <meta property="og:title" content="Gallery | Juan Pablo Serrano Pérez">
+    <meta property="og:description" content="Photos from conferences, talks and life.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://serranoperez.github.io/pages/gallery.html">
+    <meta property="og:image" content="https://serranoperez.github.io/imgs/JP.jpeg">
+    <link rel="canonical" href="https://serranoperez.github.io/pages/gallery.html">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-    <nav class="top">
+    <nav class="top" aria-label="Main">
         <ul>
             <li><a href="../index.html">Home</a></li>
-            <li><a href="../pages/about.html">About</a></li>
-            <li><a href="../pages/coding.html">Coding</a></li>
-            <li><a href="../pages/research.html">Research</a></li>
-            <!--<li><a href="../pages/conway.html">Conway's game of life</a></li>-->
+            <li><a href="about.html">About</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="coding.html">Coding</a></li>
+            <li><a href="gallery.html" aria-current="page">Gallery</a></li>
         </ul>
     </nav>
-    <div id="info-text">
-    <h2 style="text-align: center; color: #cc00bb;">Some memories captured in photographies (not necessarily about math)</h2>
-    </div>
-    <div class="gallery">
-        <figure>
-            <img src="../imgs/carlos&me.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;">My PhD supervisor Carlos Alfaro & Me in <a href="https://ilas2026.math.vt.edu/index.html">ILAS</a>, May 2026.
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/airport.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;"> Before departing from <a href="https://ilas2026.math.vt.edu/index.html">ILAS</a>, May 2026.
-            <br>From left to right: Carlos Alfaro, Wayne Barret, Tracy Hall, Me</br>
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/vt.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;">This is me standing away from the <a href="https://www.issac-conference.org/2025/"
-                target="_blank">Virginia Tech</a> entry in <a href="https://ilas2026.math.vt.edu/index.html">ILAS</a>, May 2026.
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/hookey.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;"> Gathering in <a href="https://ilas2026.math.vt.edu/index.html">ILAS</a>, May 2026.
-            <br>From left to right: Nathan Bill, William Martin, Hokie Bird, Igor Balla, Carlos Alfaro, Ralihe Villagran, Me</br>
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/halloween.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;">A halloween day, 2024
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/riding.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;"> One day riding (hehe) a horse at <a href="https://mexicocity.cdmx.gob.mx/venues/la-marquesa/"
-                target="_blank">La Marquesa</a>, February 2026.
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/esfm friends.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;">Reunion from college, January 2026
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/outside wh.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;">This is me distracted some (many) steps away from the White House.
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/me&saenz.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;">Eduardo Sáenz de Cabezón (from <a href="https://www.youtube.com/@Derivando"
-                target="_blank">Derivando</a>) and & I at the <a href="https://www.issac-conference.org/2025/"
-                target="_blank">International Symposium on Symbolic and Algebraic Computation</a>, July 2025.
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/VN2025JPCTM.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;">Outside <i>Taco loco</i> near 
-                the University of Veracruz at <a href="https://xamanek.izt.uam.mx/coloquio/2025/"
-                target="_blank">Coloquio Víctor Neummann, April 2025</a>.
-                <br>From left to right: Dr. Miguel Licona, me, Dr. Teresa Hoekstra-Mendoza, and Dr. Carlos A. Alfaro.
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/coding_theory.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;"><a href="https://sites.google.com/view/coding-mx/main"
-                target="_blank">Algebraic Applications to Coding Theory and Crypto workshop in Mexico City, March 2025</a>.
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/VN2025.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;"><a href="https://xamanek.izt.uam.mx/coloquio/2025/"
-                target="_blank">Coloquio Víctor Neummann, April 2025</a>.
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/VN2025ALL.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;"><a href="https://xamanek.izt.uam.mx/coloquio/2025/"
-                target="_blank">Coloquio Víctor Neummann, April 2025</a>
-                <br>Outside <i>Taco loco</i>.
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/geotop.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;"><a href="https://seminargeotop-a.com/merida24"
-                target="_blank">GEOTOP-A International Conference
-                Applications of Geometry and Topology, January 2024</a> at University of Yucatán, Mérida, México
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/dynamic_systems.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;"><a href="https://sites.google.com/izt.uam.mx/taller-topologia-2025-mx/home?authuser=0"
-                target="_blank">Taller mexicano de topología</a> 
-                Section of dynamic systems, UNAM, México, June 2025
-            </figcaption>
-        </figure>
-        <figure>
-            <img src="../imgs/dynamic_systems_me.jpg" onclick="openLightbox(this)">
-            <figcaption style="text-align: center;"> Me talking about sandpiles at UNAM, June, 2025
-            </figcaption>
-        </figure>
-    </div>
-    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
-        <img id="lightbox-img" src="" alt="Enlarged Image">
-    </div>
-
+    <main class="wide">
+        <h1>Gallery</h1>
+        <p>Some memories captured in photographs (not necessarily about math).</p>
+        <div class="gallery">
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/carlos%26me.jpg" alt="My PhD supervisor Carlos Alfaro and me at ILAS, May 2026." width="900" height="1600"></button>
+                <figcaption>My PhD supervisor Carlos Alfaro and me at <a href="https://ilas2026.math.vt.edu/index.html">ILAS</a>, May 2026.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/airport.jpg" alt="Before departing from ILAS, May 2026. From left to right: Carlos Alfaro, Wayne Barrett, Tracy Hall and me." width="1600" height="1201"></button>
+                <figcaption>Before departing from <a href="https://ilas2026.math.vt.edu/index.html">ILAS</a>, May 2026. From left to right: Carlos Alfaro, Wayne Barrett, Tracy Hall and me.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/vt.jpg" alt="Me standing by the Virginia Tech entrance during ILAS, May 2026." width="1600" height="1200"></button>
+                <figcaption>Me standing by the <a href="https://www.vt.edu/">Virginia Tech</a> entrance during <a href="https://ilas2026.math.vt.edu/index.html">ILAS</a>, May 2026.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/hookey.jpg" alt="Gathering at ILAS, May 2026. From left to right: Nathan Bill, William Martin, Hokie Bird, Igor Balla, Carlos Alfaro, Ralihe Villagrán and me." width="1600" height="1200" loading="lazy"></button>
+                <figcaption>Gathering at <a href="https://ilas2026.math.vt.edu/index.html">ILAS</a>, May 2026. From left to right: Nathan Bill, William Martin, Hokie Bird, Igor Balla, Carlos Alfaro, Ralihe Villagrán and me.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/halloween.jpg" alt="A Halloween day, 2024." width="1600" height="1600" loading="lazy"></button>
+                <figcaption>A Halloween day, 2024.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/riding.jpg" alt="One day riding (hehe) a horse at La Marquesa, February 2026." width="1200" height="1600" loading="lazy"></button>
+                <figcaption>One day riding (hehe) a horse at <a href="https://mexicocity.cdmx.gob.mx/venues/la-marquesa/">La Marquesa</a>, February 2026.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/esfm%20friends.jpg" alt="Reunion from college, January 2026." width="1600" height="1200" loading="lazy"></button>
+                <figcaption>Reunion from college, January 2026.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/outside%20wh.jpg" alt="Me, distracted, some (many) steps away from the White House." width="1600" height="1200" loading="lazy"></button>
+                <figcaption>Me, distracted, some (many) steps away from the White House.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/me%26saenz.jpg" alt="Eduardo Sáenz de Cabezón (from Derivando) and me at the International Symposium on Symbolic and Algebraic Computation, July 2025." width="1200" height="1600" loading="lazy"></button>
+                <figcaption>Eduardo Sáenz de Cabezón (from <a href="https://www.youtube.com/@Derivando">Derivando</a>) and me at the <a href="https://www.issac-conference.org/2025/">International Symposium on Symbolic and Algebraic Computation</a>, July 2025.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/VN2025JPCTM.jpg" alt="Outside Taco loco, near the University of Veracruz, at the Coloquio Víctor Neumann-Lara, April 2025. From left to right: Dr. Miguel Licona, me, Dr. Teresa Hoekstra-Mendoza and Dr. Carlos A. Alfaro." width="1600" height="900" loading="lazy"></button>
+                <figcaption>Outside <i>Taco loco</i>, near the University of Veracruz, at the <a href="https://xamanek.izt.uam.mx/coloquio/2025/">Coloquio Víctor Neumann-Lara</a>, April 2025. From left to right: Dr. Miguel Licona, me, Dr. Teresa Hoekstra-Mendoza and Dr. Carlos A. Alfaro.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/coding_theory.jpg" alt="Algebraic Applications to Coding Theory and Crypto workshop in Mexico City, March 2025." width="1280" height="960" loading="lazy"></button>
+                <figcaption><a href="https://sites.google.com/view/coding-mx/main">Algebraic Applications to Coding Theory and Crypto</a> workshop in Mexico City, March 2025.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/VN2025.jpg" alt="Coloquio Víctor Neumann-Lara, April 2025." width="1080" height="662" loading="lazy"></button>
+                <figcaption><a href="https://xamanek.izt.uam.mx/coloquio/2025/">Coloquio Víctor Neumann-Lara</a>, April 2025.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/VN2025ALL.jpg" alt="Coloquio Víctor Neumann-Lara, April 2025, outside Taco loco." width="1600" height="900" loading="lazy"></button>
+                <figcaption><a href="https://xamanek.izt.uam.mx/coloquio/2025/">Coloquio Víctor Neumann-Lara</a>, April 2025, outside <i>Taco loco</i>.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/geotop.jpg" alt="GEOTOP-A International Conference: Applications of Geometry and Topology, University of Yucatán, Mérida, Mexico, January 2024." width="1600" height="1200" loading="lazy"></button>
+                <figcaption><a href="https://seminargeotop-a.com/merida24">GEOTOP-A International Conference: Applications of Geometry and Topology</a>, University of Yucatán, Mérida, Mexico, January 2024.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/dynamic_systems.jpg" alt="Taller Mexicano de Topología, dynamical systems section, UNAM, Mexico, June 2025." width="1280" height="960" loading="lazy"></button>
+                <figcaption><a href="https://sites.google.com/izt.uam.mx/taller-topologia-2025-mx/home">Taller Mexicano de Topología</a>, dynamical systems section, UNAM, Mexico, June 2025.</figcaption>
+            </figure>
+            <figure>
+                <button type="button" aria-label="Enlarge photo"><img src="../imgs/dynamic_systems_me.jpg" alt="Me talking about sandpiles at UNAM, June 2025." width="1280" height="960" loading="lazy"></button>
+                <figcaption>Me talking about sandpiles at UNAM, June 2025.</figcaption>
+            </figure>
+        </div>
+    </main>
+    <dialog id="lightbox"><img src="data:," alt=""></dialog>
     <script>
-        function openLightbox(img) {
-          const lightbox = document.getElementById("lightbox");
-          const lightboxImg = document.getElementById("lightbox-img");
-          lightboxImg.src = img.src;
-          lightbox.style.display = "flex";
-        }
-      
-        function closeLightbox() {
-          document.getElementById("lightbox").style.display = "none";
-        }
-        document.addEventListener("keydown", function (event) {
-          if (event.key === "Escape") {
-            closeLightbox();
-          }
+        const lightbox = document.getElementById("lightbox");
+        const big = lightbox.querySelector("img");
+        document.querySelectorAll(".gallery button").forEach(button => {
+            button.addEventListener("click", () => {
+                const img = button.querySelector("img");
+                big.src = img.src;
+                big.alt = img.alt;
+                lightbox.showModal();
+            });
         });
-      </script>
+        lightbox.addEventListener("click", () => lightbox.close());
+    </script>
 </body>
 </html>
-

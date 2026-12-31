@@ -54,8 +54,9 @@
   if (!still) requestAnimationFrame(loop);
 
   /* Greetings */
-  const greetings = [['¡Hola!', 'es'], ['Hello!', 'en'], ['你好！', 'zh'], ['こんにちは！', 'ja'],
-                     ['Bonjour!', 'fr'], ['Ciao!', 'it'], ['Olá!', 'pt'], ['안녕하세요!', 'ko']];
+  const greetings = [['Hola, extraño', 'es'], ['Hello, stranger', 'en'], ['你好，陌生人', 'zh'], ['こんにちは、見知らぬ人', 'ja'],
+                     ['Bonjour, inconnu', 'fr'], ['Salve, sconosciuto', 'it'], ['Olá, desconhecido', 'pt'], ['안녕하세요, 낯선 분', 'ko'],
+                     ['مرحباً أيها الغريب', 'ar']];
   const el = document.getElementById('greetings');
   let id = 0;
   function show() {
@@ -65,8 +66,8 @@
     setTimeout(() => {
       el.style.opacity = 0;
       id = (id + 1) % greetings.length;
-      setTimeout(show, 750);
-    }, 1800);
+      setTimeout(show, 400);
+    }, 1000);
   }
   show();
 })();

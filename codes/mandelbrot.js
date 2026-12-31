@@ -31,10 +31,10 @@ function iterateMandelbrotWithDelay(maxIterations, delay) {
                     }
                 }
 
-                const color = (i === iterations) ? 255 : 0;
-                data[index] = color; // Red
-                data[index + 1] = color; // Green
-                data[index + 2] = color; // Blue
+                const inside = (i === iterations);
+                data[index] = 0; // Red
+                data[index + 1] = inside ? 204 : 0; // Green
+                data[index + 2] = inside ? 102 : 0; // Blue
                 data[index + 3] = 255; // Alpha
             }
         }

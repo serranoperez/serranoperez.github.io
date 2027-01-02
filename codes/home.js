@@ -66,8 +66,8 @@
     setTimeout(() => {
       el.style.opacity = 0;
       id = (id + 1) % greetings.length;
-      setTimeout(show, 400);
-    }, 1000);
+      setTimeout(show, 800);
+    }, 1500);
   }
   show();
 })();
